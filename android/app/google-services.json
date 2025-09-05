@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "992897766591",
+    "project_id": "annibagift",
+    "storage_bucket": "annibagift.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:992897766591:android:ab459f75db0bfb9feaa20a",
+        "android_client_info": {
+          "package_name": "com.example.anniba_gift"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUocAOUNKxgP-KgDmSfV2p6v3aifdQaQ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
